@@ -1,0 +1,32 @@
+{
+  "sqltools.connections": [
+    {
+      "previewLimit": 50,
+      "server": "localhost",
+      "port": 1433,
+      "driver": "MSSQL",
+      "name": "PhongKhamYTe",
+      "database": "PhongKhamYTe",
+      "mssqlOptions": {
+        "instanceName": "SQLEXPRESS",
+        "encrypt": true,
+        "trustServerCertificate": true,
+        "appName": "SQLTools",
+        "enableArithAbort": true
+      },
+      "connectionTimeout": 30
+    }
+  ],
+  "sqltools.useNodeRuntime": true,
+  "sqltools.results.customization": {
+    "table": {
+      "showVerticalLines": true,
+      "showHorizontalLines": true
+    }
+  },
+  "sqltools.format": {
+    "language": "sql",
+    "indent": "  ",
+    "reservedWordCase": "upper"
+  }
+}

@@ -1,0 +1,62 @@
+D:\Đồ án 1\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.csproj.AssemblyReference.cache
+D:\Đồ án 1\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Form1.resources
+D:\Đồ án 1\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.csproj.GenerateResource.cache
+D:\Đồ án 1\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.GeneratedMSBuildEditorConfig.editorconfig
+D:\Đồ án 1\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.AssemblyInfoInputs.cache
+D:\Đồ án 1\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.AssemblyInfo.cs
+D:\Đồ án 1\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.csproj.CoreCompileInputs.cache
+D:\Đồ án 1\Đồ án\PhongKhamYTe\bin\Debug\net48\App.config
+D:\Đồ án 1\Đồ án\PhongKhamYTe\bin\Debug\net48\PhongKhamYTe.exe.config
+D:\Đồ án 1\Đồ án\PhongKhamYTe\bin\Debug\net48\PhongKhamYTe.exe
+D:\Đồ án 1\Đồ án\PhongKhamYTe\bin\Debug\net48\PhongKhamYTe.pdb
+D:\Đồ án 1\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.exe
+D:\Đồ án 1\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.pdb
+D:\Đồ án 1\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Dialogs.dlgDoiMatKhau.resources
+D:\Đồ án 1\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.Mainform.resources
+D:\Đồ án 1\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmDangNhap.resources
+D:\Đồ án 1\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmDonThuoc.resources
+D:\Đồ án 1\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmPhieuKham_Tab2B_Logic.resources
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\bin\Debug\net48\App.config
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\bin\Debug\net48\PhongKhamYTe.exe.config
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\bin\Debug\net48\PhongKhamYTe.exe
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\bin\Debug\net48\PhongKhamYTe.pdb
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.csproj.AssemblyReference.cache
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Dialogs.dlgDoiMatKhau.resources
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Form1.resources
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmDangNhap.resources
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmDonThuoc.resources
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmPhieuKham_Tab2B_Logic.resources
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.Mainform.resources
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.csproj.GenerateResource.cache
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.AssemblyInfoInputs.cache
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.AssemblyInfo.cs
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.csproj.CoreCompileInputs.cache
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.exe
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.pdb
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmDatLichKham_v2.resources
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmPhieuKham_Tab3.resources
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmPhieuKham.resources
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.csproj.AssemblyReference.cache
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmDangNhap.resources
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmDonThuoc.resources
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmPhieuKham.resources
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.csproj.GenerateResource.cache
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.AssemblyInfoInputs.cache
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.AssemblyInfo.cs
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.csproj.CoreCompileInputs.cache
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.exe
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.pdb
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\bin\Debug\net48\App.config
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\bin\Debug\net48\PhongKhamYTe.exe.config
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\bin\Debug\net48\PhongKhamYTe.exe
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\bin\Debug\net48\PhongKhamYTe.pdb
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.Dialogs.dlgDoiMatKhau.resources
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmDatLichKham.resources
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmPhieuKham.Tab2BLogic.resources
+C:\Users\The0cean\Downloads\Đồ án\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmPhieuKham.Tab3.resources
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.Dialogs.dlgDoiMatKhau.resources
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmDatLichKham.resources
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmPhieuKham.Tab2BLogic.resources
+C:\Users\ABC\Desktop\Đồ án\PhongKhamYTe\obj\Debug\net48\PhongKhamYTe.Forms.frmPhieuKham.Tab3.resources

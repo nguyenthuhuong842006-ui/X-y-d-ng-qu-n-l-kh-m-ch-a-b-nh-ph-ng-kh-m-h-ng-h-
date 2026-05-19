@@ -1,0 +1,272 @@
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                ║
+║         PHÒNG KHÁM Y TẾ HƯNG HÀ - DATABASE SETUP PACKAGE                      ║
+║         Phiên Bản: 1.0 | Ngày: 2026-05-17                                     ║
+║                                                                                ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+📋 CHỈ MỤC TÀI LIỆU
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 BƯỚC 1: CHỌN HƯỚNG DẪN PHÙ HỢP
+
+  ┌─────────────────────────────────────────────────────────────────────────┐
+  │ Tôi là ai?                          │ Tôi nên đọc file nào?             │
+  ├─────────────────────────────────────────────────────────────────────────┤
+  │ Người dùng bình thường              │ QUICK_START.txt                   │
+  │ (không biết gì về kỹ thuật)         │ (30 phút, dễ hiểu)                │
+  ├─────────────────────────────────────────────────────────────────────────┤
+  │ Quản trị viên hệ thống              │ SETUP_GUIDE.md                    │
+  │ (có kiến thức kỹ thuật)             │ (1-2 giờ, chi tiết)               │
+  ├─────────────────────────────────────────────────────────────────────────┤
+  │ Nhà phát triển                      │ INSTALLATION_SUMMARY.md           │
+  │ (muốn hiểu chi tiết)                │ (2-3 giờ, kỹ thuật)               │
+  ├─────────────────────────────────────────────────────────────────────────┤
+  │ Tất cả mọi người                    │ START_HERE.md                     │
+  │ (không biết bắt đầu từ đâu)         │ (5 phút, điểm bắt đầu)            │
+  └─────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📁 DANH SÁCH TẤT CẢ CÁC FILE
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 SCRIPTS CÀI ĐẶT (4 file)
+─────────────────────────────────────────────────────────────────────────────
+
+  0. setup.cmd
+     • Hệ điều hành: Tất cả
+     • Cách sử dụng: Wrapper tự động chọn script phù hợp
+     • Mô tả: Tự động phát hiện OS và chạy script thích hợp
+     • Tính năng: Đơn giản hóa quá trình cài đặt
+
+  1. setup-database.bat
+     • Hệ điều hành: Windows
+     • Cách sử dụng: Nhấp đúp hoặc chạy từ Command Prompt
+     • Mô tả: Script Batch tự động cài đặt database
+     • Tính năng: Tự động phát hiện SQL Server, tạo database, bảng, procedures
+
+  2. setup-database.ps1
+     • Hệ điều hành: Windows
+     • Cách sử dụng: Chạy từ PowerShell
+     • Mô tả: Script PowerShell với tính năng nâng cao
+     • Tính năng: Hỗ trợ tham số dòng lệnh, xử lý lỗi tốt hơn
+
+  3. setup-database.sh
+     • Hệ điều hành: macOS, Linux
+     • Cách sử dụng: Chạy từ Terminal: ./setup-database.sh
+     • Mô tả: Script Bash cho Unix-like systems
+     • Tính năng: Tương thích với Docker, hỗ trợ sqlcmd và mssql-cli
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📖 TÀI LIỆU HƯỚNG DẪN (5 file)
+─────────────────────────────────────────────────────────────────────────────
+
+  1. START_HERE.md ⭐ BẮT ĐẦU TẠI ĐÂY
+     • Dành cho: Tất cả mọi người
+     • Thời gian: 5 phút
+     • Nội dung:
+       - Chọn hướng dẫn phù hợp
+       - Cài đặt nhanh 3 bước
+       - Danh sách tất cả file
+       - Mẹo hữu ích
+     • Khi nào đọc: Lần đầu tiên
+
+  2. QUICK_START.txt
+     • Dành cho: Người dùng bình thường
+     • Thời gian: 30 phút
+     • Nội dung:
+       - Hướng dẫn từng bước chi tiết
+       - Cài đặt SQL Server (Windows, Mac, Linux)
+       - Cài đặt SQL Tools
+       - Chạy script
+       - Xác minh cài đặt
+     • Khi nào đọc: Nếu bạn là người dùng bình thường
+
+  3. README.md
+     • Dành cho: Người dùng nhanh
+     • Thời gian: 5 phút
+     • Nội dung:
+       - Cài đặt nhanh 3 bước
+       - Danh sách file
+       - Tài khoản mặc định
+     • Khi nào đọc: Nếu bạn muốn cài đặt nhanh chóng
+
+  4. SETUP_GUIDE.md
+     • Dành cho: Quản trị viên hệ thống, kỹ sư
+     • Thời gian: 1-2 giờ
+     • Nội dung:
+       - Yêu cầu hệ thống
+       - Cài đặt SQL Server chi tiết (Windows, Mac, Linux)
+       - Cài đặt SQL Tools chi tiết
+       - Chạy script với tham số
+       - Xác minh cài đặt
+       - Khắc phục sự cố (10+ lỗi phổ biến)
+       - Tài liệu tham khảo
+     • Khi nào đọc: Nếu bạn là quản trị viên hoặc kỹ sư
+
+  5. INSTALLATION_SUMMARY.md
+     • Dành cho: Nhà phát triển
+     • Thời gian: 2-3 giờ
+     • Nội dung:
+       - Tóm tắt các file được tạo
+       - Mục đích của mỗi script
+       - Quy trình cài đặt chi tiết
+       - Tham số script
+       - Các bước thực hiện
+       - Kiểm tra cài đặt thành công
+       - Hướng dẫn cho các nhóm người dùng
+     • Khi nào đọc: Nếu bạn là nhà phát triển
+
+═══════════════════════════════════════════════════════════════════════════════
+
+⚙️ TỆP CẤU HÌNH (1 file)
+─────────────────────────────────────────────────────────────────────────────
+
+  1. config-example.json
+     • Mô tả: Mẫu cấu hình database
+     • Nội dung:
+       - Cấu hình kết nối (server, port, database, username, password)
+       - Cấu hình setup (auto-create, backup)
+       - Cấu hình logging
+     • Khi nào sử dụng: Khi bạn muốn tùy chỉnh cài đặt
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📊 BẢNG SO SÁNH HƯỚNG DẪN
+
+═══════════════════════════════════════════════════════════════════════════════
+
+  Tiêu Chí              │ QUICK_START │ SETUP_GUIDE │ INSTALLATION_SUMMARY
+  ──────────────────────┼─────────────┼─────────────┼──────────────────────
+  Thời gian             │ 30 phút     │ 1-2 giờ     │ 2-3 giờ
+  Độ chi tiết           │ Trung bình  │ Cao         │ Rất cao
+  Dành cho              │ Người dùng  │ Quản trị    │ Nhà phát triển
+  Cài SQL Server        │ Có          │ Có          │ Không
+  Cài SQL Tools         │ Có          │ Có          │ Không
+  Khắc phục sự cố       │ Cơ bản      │ Chi tiết    │ Không
+  Tham số script        │ Không       │ Có          │ Có
+  Sơ đồ quy trình       │ Không       │ Không       │ Có
+
+═══════════════════════════════════════════════════════════════════════════════
+
+⚡ CÀI ĐẶT NHANH (3 BƯỚC)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+  BƯỚC 1: CÀI ĐẶT SQL SERVER
+  ─────────────────────────────────────────────────────────────────────────
+  
+  🪟 WINDOWS:
+     • Truy cập: https://www.microsoft.com/en-us/sql-server/sql-server-downloads
+     • Tải: SQL Server 2019 Express
+     • Cài đặt: Làm theo hướng dẫn
+  
+  🍎 MAC:
+     • Cài Docker: https://www.docker.com/products/docker-desktop
+     • Chạy: docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=YourPassword123" \
+               -p 1433:1433 -d mcr.microsoft.com/mssql/server:2019-latest
+  
+  🐧 LINUX:
+     • Cài Docker hoặc sử dụng apt-get
+     • Chạy: docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=YourPassword123" \
+               -p 1433:1433 -d mcr.microsoft.com/mssql/server:2019-latest
+
+  ─────────────────────────────────────────────────────────────────────────
+
+  BƯỚC 2: CÀI ĐẶT SQL TOOLS
+  ─────────────────────────────────────────────────────────────────────────
+  
+  🪟 WINDOWS:
+     • Truy cập: https://learn.microsoft.com/en-us/sql/tools/sqlcmd-utility
+     • Tải: sqlcmd installer
+     • Cài đặt: Làm theo hướng dẫn
+  
+  🍎 MAC:
+     • Chạy: brew install mssql-tools
+  
+  🐧 LINUX:
+     • Chạy: sudo apt-get install mssql-tools
+
+  ─────────────────────────────────────────────────────────────────────────
+
+  BƯỚC 3: CHẠY SCRIPT CÀI ĐẶT
+  ─────────────────────────────────────────────────────────────────────────
+  
+  🪟 WINDOWS:
+     • Nhấp đúp: setup-database.bat
+     • Hoặc chạy: setup-database.bat
+  
+  🍎 MAC / 🐧 LINUX:
+     • Chạy: chmod +x setup-database.sh
+     • Chạy: ./setup-database.sh
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🔐 TÀI KHOẢN MẶC ĐỊNH
+
+═══════════════════════════════════════════════════════════════════════════════
+
+  Username: admin
+  Password: Admin@123
+
+  ⚠️  LƯU Ý: Thay đổi mật khẩu này sau lần đăng nhập đầu tiên!
+
+═══════════════════════════════════════════════════════════════════════════════
+
+❓ GIẢI ĐÁP THẮC MẮC
+
+═══════════════════════════════════════════════════════════════════════════════
+
+  Q: Tôi nên bắt đầu từ đâu?
+  A: Đọc file START_HERE.md
+
+  Q: Tôi không biết gì về kỹ thuật, tôi nên làm gì?
+  A: Đọc file QUICK_START.txt
+
+  Q: Tôi muốn cài đặt nhanh chóng, tôi nên làm gì?
+  A: Đọc file README.md
+
+  Q: Tôi gặp lỗi, tôi nên làm gì?
+  A: Xem phần "Khắc Phục Sự Cố" trong SETUP_GUIDE.md
+
+  Q: Tôi muốn hiểu chi tiết, tôi nên làm gì?
+  A: Đọc file INSTALLATION_SUMMARY.md
+
+  Q: Tôi muốn tùy chỉnh cài đặt, tôi nên làm gì?
+  A: Xem file config-example.json
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📞 LIÊN HỆ HỖ TRỢ
+
+═══════════════════════════════════════════════════════════════════════════════
+
+  Email: support@phongkhamyte.local
+  Phone: +84 (0) 123 456 789
+  Website: https://phongkhamyte.local
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✨ THÔNG TIN PHIÊN BẢN
+
+═══════════════════════════════════════════════════════════════════════════════
+
+  Phiên Bản: 1.0
+  Ngày Cập Nhật: 2026-05-17
+  Tác Giả: Phòng Khám Y Tế Hưng Hà
+  Hỗ Trợ: Windows, macOS, Linux
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎉 SẴN SÀNG? BẮT ĐẦU NGAY!
+
+  1. Mở file START_HERE.md
+  2. Chọn hướng dẫn phù hợp
+  3. Làm theo các bước
+  4. Hoàn thành cài đặt!
+
+═══════════════════════════════════════════════════════════════════════════════

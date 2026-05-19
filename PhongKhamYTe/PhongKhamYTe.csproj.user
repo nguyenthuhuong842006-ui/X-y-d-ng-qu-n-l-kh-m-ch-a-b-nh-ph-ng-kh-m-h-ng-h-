@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Controls\CardPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Controls\LoadingOverlay.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Controls\RoundedButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Controls\StatusBadge.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Dialogs\dlgBacSi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\dlgBenhNhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\dlgDoiMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\dlgLeTan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\dlgProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\dlgQuanLy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Dialogs\dlgBacSi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Dialogs\dlgBenhNhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Dialogs\dlgDoiMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Dialogs\dlgLeTan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Dialogs\dlgProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Dialogs\dlgQuanLy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmBaoCao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmDangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmDatLichKham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmDatLichKham_v2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmDonThuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmPhieuKham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmPhieuKham.Tab2B.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmPhieuKham.Tab2BLogic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmPhieuKham.Tab3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmPhieuKham_Tab2B.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmPhieuKham_Tab2B_Logic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmPhieuKham_Tab3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmQuanLyNhanSu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmQuanLyThuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmTrangChu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Mainform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

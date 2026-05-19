@@ -1,0 +1,27 @@
+{
+  "database": {
+    "server": "localhost",
+    "port": 1433,
+    "database": "PhongKhamYTe",
+    "username": "sa",
+    "password": "YourPassword123",
+    "authentication": "SqlServer",
+    "encrypt": false,
+    "trustServerCertificate": true,
+    "connectionTimeout": 30,
+    "commandTimeout": 300
+  },
+  "setup": {
+    "autoCreateDatabase": true,
+    "autoCreateTables": true,
+    "autoCreateProcedures": true,
+    "autoInsertSeedData": true,
+    "backupBeforeSetup": true
+  },
+  "logging": {
+    "enabled": true,
+    "logDirectory": "./Logs",
+    "logLevel": "Info",
+    "retentionDays": 30
+  }
+}
